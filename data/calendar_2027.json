@@ -1,0 +1,457 @@
+{
+  "year": 2027,
+  "source": "https://adelaide.edu.au/students/manage-study/academic-calendar/",
+  "weekRule": "Year Week 1 is the Monday-Sunday week containing January 1, 2027 (Mon 28 Dec 2026 - Sun 3 Jan 2027).",
+  "weeks": {
+    "2026-12-28": {
+      "yearWeek": 1,
+      "monday": "2026-12-28",
+      "sunday": "2027-01-03"
+    },
+    "2027-01-04": {
+      "yearWeek": 2,
+      "monday": "2027-01-04",
+      "sunday": "2027-01-10"
+    },
+    "2027-01-11": {
+      "yearWeek": 3,
+      "monday": "2027-01-11",
+      "sunday": "2027-01-17"
+    },
+    "2027-01-18": {
+      "yearWeek": 4,
+      "monday": "2027-01-18",
+      "sunday": "2027-01-24"
+    },
+    "2027-01-25": {
+      "yearWeek": 5,
+      "monday": "2027-01-25",
+      "sunday": "2027-01-31"
+    },
+    "2027-02-01": {
+      "yearWeek": 6,
+      "monday": "2027-02-01",
+      "sunday": "2027-02-07"
+    },
+    "2027-02-08": {
+      "yearWeek": 7,
+      "monday": "2027-02-08",
+      "sunday": "2027-02-14",
+      "term": "Semester 1",
+      "shortLabel": "S1 O-W1",
+      "fullLabel": "Semester 1 Orientation",
+      "kind": "orientation",
+      "semesterWeek": null
+    },
+    "2027-02-15": {
+      "yearWeek": 8,
+      "monday": "2027-02-15",
+      "sunday": "2027-02-21",
+      "term": "Semester 1",
+      "shortLabel": "S1 O-W2",
+      "fullLabel": "Semester 1 Orientation",
+      "kind": "orientation",
+      "semesterWeek": null
+    },
+    "2027-02-22": {
+      "yearWeek": 9,
+      "monday": "2027-02-22",
+      "sunday": "2027-02-28",
+      "term": "Semester 1",
+      "shortLabel": "S1 W1",
+      "fullLabel": "Semester 1 Week 1",
+      "kind": "teaching",
+      "semesterWeek": 1
+    },
+    "2027-03-01": {
+      "yearWeek": 10,
+      "monday": "2027-03-01",
+      "sunday": "2027-03-07",
+      "term": "Semester 1",
+      "shortLabel": "S1 W2",
+      "fullLabel": "Semester 1 Week 2",
+      "kind": "teaching",
+      "semesterWeek": 2
+    },
+    "2027-03-08": {
+      "yearWeek": 11,
+      "monday": "2027-03-08",
+      "sunday": "2027-03-14",
+      "term": "Semester 1",
+      "shortLabel": "S1 W3",
+      "fullLabel": "Semester 1 Week 3",
+      "kind": "teaching",
+      "semesterWeek": 3
+    },
+    "2027-03-15": {
+      "yearWeek": 12,
+      "monday": "2027-03-15",
+      "sunday": "2027-03-21",
+      "term": "Semester 1",
+      "shortLabel": "S1 W4",
+      "fullLabel": "Semester 1 Week 4",
+      "kind": "teaching",
+      "semesterWeek": 4
+    },
+    "2027-03-22": {
+      "yearWeek": 13,
+      "monday": "2027-03-22",
+      "sunday": "2027-03-28",
+      "term": "Semester 1",
+      "shortLabel": "S1 W5",
+      "fullLabel": "Semester 1 Week 5",
+      "kind": "teaching",
+      "semesterWeek": 5
+    },
+    "2027-03-29": {
+      "yearWeek": 14,
+      "monday": "2027-03-29",
+      "sunday": "2027-04-04",
+      "term": "Semester 1",
+      "shortLabel": "S1 W6",
+      "fullLabel": "Semester 1 Week 6",
+      "kind": "teaching",
+      "semesterWeek": 6
+    },
+    "2027-04-05": {
+      "yearWeek": 15,
+      "monday": "2027-04-05",
+      "sunday": "2027-04-11",
+      "term": "Semester 1",
+      "shortLabel": "S1 W7",
+      "fullLabel": "Semester 1 Week 7",
+      "kind": "teaching",
+      "semesterWeek": 7
+    },
+    "2027-04-12": {
+      "yearWeek": 16,
+      "monday": "2027-04-12",
+      "sunday": "2027-04-18",
+      "term": "Semester 1",
+      "shortLabel": "S1 W8",
+      "fullLabel": "Semester 1 Week 8",
+      "kind": "teaching",
+      "semesterWeek": 8
+    },
+    "2027-04-19": {
+      "yearWeek": 17,
+      "monday": "2027-04-19",
+      "sunday": "2027-04-25",
+      "term": "Semester 1",
+      "shortLabel": "S1 Break",
+      "fullLabel": "Semester 1 Mid-Semester Break",
+      "kind": "break",
+      "semesterWeek": null
+    },
+    "2027-04-26": {
+      "yearWeek": 18,
+      "monday": "2027-04-26",
+      "sunday": "2027-05-02",
+      "term": "Semester 1",
+      "shortLabel": "S1 Break",
+      "fullLabel": "Semester 1 Mid-Semester Break",
+      "kind": "break",
+      "semesterWeek": null
+    },
+    "2027-05-03": {
+      "yearWeek": 19,
+      "monday": "2027-05-03",
+      "sunday": "2027-05-09",
+      "term": "Semester 1",
+      "shortLabel": "S1 W9",
+      "fullLabel": "Semester 1 Week 9",
+      "kind": "teaching",
+      "semesterWeek": 9
+    },
+    "2027-05-10": {
+      "yearWeek": 20,
+      "monday": "2027-05-10",
+      "sunday": "2027-05-16",
+      "term": "Semester 1",
+      "shortLabel": "S1 W10",
+      "fullLabel": "Semester 1 Week 10",
+      "kind": "teaching",
+      "semesterWeek": 10
+    },
+    "2027-05-17": {
+      "yearWeek": 21,
+      "monday": "2027-05-17",
+      "sunday": "2027-05-23",
+      "term": "Semester 1",
+      "shortLabel": "S1 W11",
+      "fullLabel": "Semester 1 Week 11",
+      "kind": "teaching",
+      "semesterWeek": 11
+    },
+    "2027-05-24": {
+      "yearWeek": 22,
+      "monday": "2027-05-24",
+      "sunday": "2027-05-30",
+      "term": "Semester 1",
+      "shortLabel": "S1 W12",
+      "fullLabel": "Semester 1 Week 12",
+      "kind": "teaching",
+      "semesterWeek": 12
+    },
+    "2027-05-31": {
+      "yearWeek": 23,
+      "monday": "2027-05-31",
+      "sunday": "2027-06-06",
+      "term": "Semester 1",
+      "shortLabel": "S1 SWOT",
+      "fullLabel": "Semester 1 SWOT Week",
+      "kind": "swot",
+      "semesterWeek": null
+    },
+    "2027-06-07": {
+      "yearWeek": 24,
+      "monday": "2027-06-07",
+      "sunday": "2027-06-13",
+      "term": "Semester 1",
+      "shortLabel": "S1 Exam",
+      "fullLabel": "Semester 1 Exam Period",
+      "kind": "exam",
+      "semesterWeek": null
+    },
+    "2027-06-14": {
+      "yearWeek": 25,
+      "monday": "2027-06-14",
+      "sunday": "2027-06-20",
+      "term": "Semester 1",
+      "shortLabel": "S1 Exam",
+      "fullLabel": "Semester 1 Exam Period",
+      "kind": "exam",
+      "semesterWeek": null
+    },
+    "2027-06-21": {
+      "yearWeek": 26,
+      "monday": "2027-06-21",
+      "sunday": "2027-06-27"
+    },
+    "2027-06-28": {
+      "yearWeek": 27,
+      "monday": "2027-06-28",
+      "sunday": "2027-07-04"
+    },
+    "2027-07-05": {
+      "yearWeek": 28,
+      "monday": "2027-07-05",
+      "sunday": "2027-07-11"
+    },
+    "2027-07-12": {
+      "yearWeek": 29,
+      "monday": "2027-07-12",
+      "sunday": "2027-07-18"
+    },
+    "2027-07-19": {
+      "yearWeek": 30,
+      "monday": "2027-07-19",
+      "sunday": "2027-07-25"
+    },
+    "2027-07-26": {
+      "yearWeek": 31,
+      "monday": "2027-07-26",
+      "sunday": "2027-08-01",
+      "term": "Semester 2",
+      "shortLabel": "S2 O-Wk",
+      "fullLabel": "Semester 2 Orientation",
+      "kind": "orientation",
+      "semesterWeek": null
+    },
+    "2027-08-02": {
+      "yearWeek": 32,
+      "monday": "2027-08-02",
+      "sunday": "2027-08-08",
+      "term": "Semester 2",
+      "shortLabel": "S2 W1",
+      "fullLabel": "Semester 2 Week 1",
+      "kind": "teaching",
+      "semesterWeek": 1
+    },
+    "2027-08-09": {
+      "yearWeek": 33,
+      "monday": "2027-08-09",
+      "sunday": "2027-08-15",
+      "term": "Semester 2",
+      "shortLabel": "S2 W2",
+      "fullLabel": "Semester 2 Week 2",
+      "kind": "teaching",
+      "semesterWeek": 2
+    },
+    "2027-08-16": {
+      "yearWeek": 34,
+      "monday": "2027-08-16",
+      "sunday": "2027-08-22",
+      "term": "Semester 2",
+      "shortLabel": "S2 W3",
+      "fullLabel": "Semester 2 Week 3",
+      "kind": "teaching",
+      "semesterWeek": 3
+    },
+    "2027-08-23": {
+      "yearWeek": 35,
+      "monday": "2027-08-23",
+      "sunday": "2027-08-29",
+      "term": "Semester 2",
+      "shortLabel": "S2 W4",
+      "fullLabel": "Semester 2 Week 4",
+      "kind": "teaching",
+      "semesterWeek": 4
+    },
+    "2027-08-30": {
+      "yearWeek": 36,
+      "monday": "2027-08-30",
+      "sunday": "2027-09-05",
+      "term": "Semester 2",
+      "shortLabel": "S2 W5",
+      "fullLabel": "Semester 2 Week 5",
+      "kind": "teaching",
+      "semesterWeek": 5
+    },
+    "2027-09-06": {
+      "yearWeek": 37,
+      "monday": "2027-09-06",
+      "sunday": "2027-09-12",
+      "term": "Semester 2",
+      "shortLabel": "S2 W6",
+      "fullLabel": "Semester 2 Week 6",
+      "kind": "teaching",
+      "semesterWeek": 6
+    },
+    "2027-09-13": {
+      "yearWeek": 38,
+      "monday": "2027-09-13",
+      "sunday": "2027-09-19",
+      "term": "Semester 2",
+      "shortLabel": "S2 W7",
+      "fullLabel": "Semester 2 Week 7",
+      "kind": "teaching",
+      "semesterWeek": 7
+    },
+    "2027-09-20": {
+      "yearWeek": 39,
+      "monday": "2027-09-20",
+      "sunday": "2027-09-26",
+      "term": "Semester 2",
+      "shortLabel": "S2 W8",
+      "fullLabel": "Semester 2 Week 8",
+      "kind": "teaching",
+      "semesterWeek": 8
+    },
+    "2027-09-27": {
+      "yearWeek": 40,
+      "monday": "2027-09-27",
+      "sunday": "2027-10-03",
+      "term": "Semester 2",
+      "shortLabel": "S2 Break",
+      "fullLabel": "Semester 2 Mid-Semester Break",
+      "kind": "break",
+      "semesterWeek": null
+    },
+    "2027-10-04": {
+      "yearWeek": 41,
+      "monday": "2027-10-04",
+      "sunday": "2027-10-10",
+      "term": "Semester 2",
+      "shortLabel": "S2 Break",
+      "fullLabel": "Semester 2 Mid-Semester Break",
+      "kind": "break",
+      "semesterWeek": null
+    },
+    "2027-10-11": {
+      "yearWeek": 42,
+      "monday": "2027-10-11",
+      "sunday": "2027-10-17",
+      "term": "Semester 2",
+      "shortLabel": "S2 W9",
+      "fullLabel": "Semester 2 Week 9",
+      "kind": "teaching",
+      "semesterWeek": 9
+    },
+    "2027-10-18": {
+      "yearWeek": 43,
+      "monday": "2027-10-18",
+      "sunday": "2027-10-24",
+      "term": "Semester 2",
+      "shortLabel": "S2 W10",
+      "fullLabel": "Semester 2 Week 10",
+      "kind": "teaching",
+      "semesterWeek": 10
+    },
+    "2027-10-25": {
+      "yearWeek": 44,
+      "monday": "2027-10-25",
+      "sunday": "2027-10-31",
+      "term": "Semester 2",
+      "shortLabel": "S2 W11",
+      "fullLabel": "Semester 2 Week 11",
+      "kind": "teaching",
+      "semesterWeek": 11
+    },
+    "2027-11-01": {
+      "yearWeek": 45,
+      "monday": "2027-11-01",
+      "sunday": "2027-11-07",
+      "term": "Semester 2",
+      "shortLabel": "S2 W12",
+      "fullLabel": "Semester 2 Week 12",
+      "kind": "teaching",
+      "semesterWeek": 12
+    },
+    "2027-11-08": {
+      "yearWeek": 46,
+      "monday": "2027-11-08",
+      "sunday": "2027-11-14",
+      "term": "Semester 2",
+      "shortLabel": "S2 SWOT",
+      "fullLabel": "Semester 2 SWOT Week",
+      "kind": "swot",
+      "semesterWeek": null
+    },
+    "2027-11-15": {
+      "yearWeek": 47,
+      "monday": "2027-11-15",
+      "sunday": "2027-11-21",
+      "term": "Semester 2",
+      "shortLabel": "S2 Exam",
+      "fullLabel": "Semester 2 Exam Period",
+      "kind": "exam",
+      "semesterWeek": null
+    },
+    "2027-11-22": {
+      "yearWeek": 48,
+      "monday": "2027-11-22",
+      "sunday": "2027-11-28",
+      "term": "Semester 2",
+      "shortLabel": "S2 Exam",
+      "fullLabel": "Semester 2 Exam Period",
+      "kind": "exam",
+      "semesterWeek": null
+    },
+    "2027-11-29": {
+      "yearWeek": 49,
+      "monday": "2027-11-29",
+      "sunday": "2027-12-05"
+    },
+    "2027-12-06": {
+      "yearWeek": 50,
+      "monday": "2027-12-06",
+      "sunday": "2027-12-12"
+    },
+    "2027-12-13": {
+      "yearWeek": 51,
+      "monday": "2027-12-13",
+      "sunday": "2027-12-19"
+    },
+    "2027-12-20": {
+      "yearWeek": 52,
+      "monday": "2027-12-20",
+      "sunday": "2027-12-26"
+    },
+    "2027-12-27": {
+      "yearWeek": 53,
+      "monday": "2027-12-27",
+      "sunday": "2028-01-02"
+    }
+  }
+}

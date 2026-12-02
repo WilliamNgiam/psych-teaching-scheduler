@@ -1,0 +1,9 @@
+{
+  "name": "adelaide-psyc-2027-scheduler",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/schedule.test.mjs"
+  }
+}
